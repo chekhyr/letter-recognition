@@ -1,6 +1,6 @@
 import numpy as np
-imgs = np.load("imgs.npy")
-lbls = np.load("lbls.npy")
+imgs = np.load("./prep/imgs.npy")
+lbls = np.load("./prep/lbls.npy")
 
 uni, cnt = np.unique(lbls, return_counts=True)
 print(dict(zip(uni, cnt)))
@@ -41,13 +41,13 @@ lbls = lbls[idx]
 
 import os
 try:
-    os.remove('imgs_tr.npy')
+    os.remove('./prep/imgs_tr.npy')
 except OSError:
     pass
 try:
-    os.remove('lbls_tr.npy')
+    os.remove('./prep/lbls_tr.npy')
 except OSError:
     pass
 
-np.save('imgs_tr', imgs)
-np.save('lbls_tr', lbls)
+np.save('./prep/imgs_tr', imgs)
+np.save('./prep/lbls_tr', lbls)

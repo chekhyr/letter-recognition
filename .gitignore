@@ -1,6 +1,6 @@
-/*.npy
-/*.sav
+*.npy
+*.sav
+/data
+#/data.zip
 /test.json
 /logs
-#/data.zip
-/data

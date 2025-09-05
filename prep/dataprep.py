@@ -34,5 +34,5 @@ try:
 except OSError:
     pass
 
-np.save('imgs', imgs)
-np.save('lbls', lbls)
+np.save('./prep/imgs', imgs)
+np.save('./prep/lbls', lbls)
